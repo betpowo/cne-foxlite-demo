@@ -9,6 +9,7 @@ import foxlite.FoxCamera;
 import foxlite.material.FoxMaterial;
 import flixel.graphics.tile.FlxGraphicsShader;
 import foxlite.funkin.FoxFunkinSprite;
+import flixel.text.FlxTextBorderStyle;
 
 var scene:FoxScene;
 var camera:FoxCamera = new FoxCamera();
@@ -49,7 +50,7 @@ function postCreate() {
 	scene.add(light);
 
     t.text.font = Paths.font('StatusPlz.ttf');
-    t.text.borderStyle = flixel.text.FlxTextBorderStyle.OUTLINE;
+    t.text.borderStyle = FlxTextBorderStyle.OUTLINE;
     t.text.borderColor = 0xff000000;
     t.text.borderSize = 2;
     t.camera = camOther;
@@ -65,7 +66,6 @@ function postCreate() {
     gf3D = new FoxFunkinSprite(gf, FoxMaterial.create(basicSprite), pixelSize);
     scene.add(gf3D);
     gf3D.position.setTo(0, 0.4, -0.25);
-    gf3D.useMatrixOffsets = false; // for some reason i have to do that
 
     dad3D = new FoxFunkinSprite(dad, FoxMaterial.create(basicSprite), pixelSize);
     scene.add(dad3D);
